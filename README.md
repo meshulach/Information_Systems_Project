@@ -1,2 +1,1 @@
-# Information_Systems_Project
-Repository for Information Systems Engineering course
+This repository is created for the Information Systems Engineering course.
